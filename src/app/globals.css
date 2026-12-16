@@ -1,26 +1,65 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  /* Warm editorial palette in the style of tryelip.ai (paper, ink, amber). */
+  --color-paper: #f4f0e6;
+  --color-card: #fdfcf8;
+  --color-panel: #ebe6d9;
+  --color-ink: #221c15;
+  --color-muted: #5a5246;
+  --color-faint: #8a8173;
+  --color-line: #dfd7c7;
+  --color-amber: #f5a800;
+  --color-accent: #c9781b;
+  --color-accent-strong: #8a5200;
+  --color-accent-soft: #fbe6b3;
+  --color-good: #3d6b3a;
+  --color-good-soft: #e8efdc;
+  --color-warn: #8a5200;
+  --color-warn-soft: #fbefcf;
+  --color-bad: #9b2c2c;
+  --color-bad-soft: #f6e4df;
+  --color-info: #4a5a6a;
+  --color-info-soft: #e9ebe6;
+  --font-sans: var(--font-geist), system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: var(--font-newsreader), "Iowan Old Style", Georgia, serif;
+  --shadow-card: 0 1px 2px #1e1c1814, 0 0 0 1px #1e1c1808;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  background: var(--color-paper);
+  color: var(--color-ink);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer base {
+  h1,
+  h2 {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    letter-spacing: -0.022em;
+    text-wrap: balance;
+  }
+  h1 em,
+  h2 em {
+    font-style: italic;
+    letter-spacing: -0.01em;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* Job descriptions are plain text with line breaks */
+.prose-plain {
+  white-space: pre-wrap;
+  line-height: 1.65;
 }
