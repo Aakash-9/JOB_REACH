@@ -166,14 +166,4 @@ tests/                         vitest suites with mocked HTTP and DNS
 - The SSRF guard checks DNS before connecting. A DNS-rebinding race is theoretically possible; pin the resolved IP for hosted use.
 - Jooble returns snippets, not full descriptions, so its matches have fewer reasons.
 
-## Demo script (about 3 minutes)
-
-Before recording: sign in, open `/pipeline` and click **Add 6 labelled sample candidates**. Keep a second (private) browser window open for the company and candidate links.
-
-1. **The problem (20s).** "In this model, companies pay only when they hire. The hard part is getting companies to answer. Nobody replies to 'use our platform'. They reply to 'here are people for the role you just opened'."
-2. **Signal (30s).** **Radar** → *Roles in India*. "These companies opened roles on their own career boards in the last two weeks. 36% of open roles out there are stale, so those don't count." Point at a role with "1 fit · Build shortlist".
-3. **Shortlist (20s).** Click **Build shortlist**. On the pipeline, show the company link and the ready email to their hiring contact. Click "I sent it".
-4. **The company (35s).** Open the company link in the private window. "No login, no names. Here are the skills their posting asks for, and the resume lines that prove them." Click **Request intro**.
-5. **The candidate (25s).** Back on the pipeline the stage reads "Company asked · waiting for candidate". Open the candidate's link: "Razorpay wants to meet you." Click **Yes, introduce me**.
-6. **To fee (30s).** Pipeline: copy the intro email, **Mark interviewing**, type 28,00,000 INR, **Mark hired**. The tiles show ₹2,80,000 earned and the refund date. "Every step is taken by the side it belongs to. Nothing is guessed, scraped or sent by the app."
 7. **Close (15s).** "Candidates get a warm intro instead of a portal. The company gets a shortlist for a role it's filling right now. And the platform gets paid for the hire."
